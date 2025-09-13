@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "paths": {
+            "#contexts/*": ["src/contexts/*"],
+            "#errors/*": ["src/errors/*"],
+            "#repositories/*": ["src/repositories/*"],
+            "#runners/*": ["src/runners/*"],
+            "#services/*": ["src/services/*"],
+            "#tools/*": ["src/tools/*"],
+            "#use_cases/*": ["src/use_cases/*"]
+        }
+    }
+}

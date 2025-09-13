@@ -1,0 +1,60 @@
+{
+    "name": "@czlab/run-when-changes",
+    "description": "This library can be used to execute commands when certain content changes occur. It operates by hashing the content using SHA256, storing the resulting hash in a preconfigured file. Upon subsequent runs, the library will compare the stored hash with the current hash of the content. If the two hashes differ, the library will then proceed to execute the specified command.",
+    "keywords": [
+        "runner",
+        "command",
+        "execute",
+        "sha256",
+        "content",
+        "change"
+    ],
+    "version": "0.1.0",
+    "author": {
+        "name": "Dylan Valentin",
+        "email": "dylan.valentin@ik.me",
+        "url": "https://github.com/czyrok"
+    },
+    "homepage": "https://github.com/czyrok/czlab.run-when-changes#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/czyrok/czlab.run-when-changes.git"
+    },
+    "license": "MIT",
+    "scripts": {
+        "start": "tsx index.ts --",
+        "typecheck": "tsc --project ./tsconfig.typecheck.json",
+        "format:all": "prettier ./**/*.ts ./**/*.json --write",
+        "prepare:dist": "tsx build.ts",
+        "build": "rimraf .dist && npm run prepare:dist",
+        "generate:readme": "readme generate --config .blueprint.json"
+    },
+    "bin": {
+        "run-when-changes": ".dist/index.mjs"
+    },
+    "files": [
+        "package.json",
+        "README.md",
+        "LICENSE",
+        ".dist/**/*"
+    ],
+    "dependencies": {
+        "cross-spawn": "^7.0.6",
+        "effect": "^3.17.13",
+        "glob": "^11.0.3"
+    },
+    "devDependencies": {
+        "@appnest/readme": "^1.2.7",
+        "@types/cross-spawn": "^6.0.6",
+        "@types/node": "^24.3.1",
+        "esbuild": "^0.25.9",
+        "prettier": "^3.6.2",
+        "rimraf": "^6.0.1",
+        "tsx": "^4.20.5",
+        "typescript": "^5.9.2"
+    },
+    "engines": {
+        "node": "22"
+    },
+    "packageManager": "bun@1.2.18"
+}

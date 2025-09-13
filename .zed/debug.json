@@ -1,0 +1,11 @@
+[
+    {
+        "label": "Debug JS file",
+        "type": "node",
+        "adapter": "JavaScript",
+        "request": "launch",
+        "program": "npm",
+        "args": ["start"],
+        "skipFiles": ["<node_internals>/**"]
+    }
+]
